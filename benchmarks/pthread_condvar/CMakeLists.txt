@@ -1,0 +1,3 @@
+add_library(bench_pthread_condvar STATIC bench_pthread_condvar.cpp)
+target_link_libraries(bench_pthread_condvar PUBLIC bench_core)
+target_include_directories(bench_pthread_condvar PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})

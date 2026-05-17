@@ -1,0 +1,7 @@
+add_subdirectory(condvar)
+add_subdirectory(pthread_condvar)
+add_subdirectory(eventfd)
+add_subdirectory(posix_sem)
+add_subdirectory(futex)
+add_subdirectory(busy_wait_atomic)
+add_subdirectory(userspace_rcu)

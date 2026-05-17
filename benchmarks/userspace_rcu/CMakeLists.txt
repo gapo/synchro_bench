@@ -1,0 +1,3 @@
+add_library(bench_userspace_rcu STATIC bench_userspace_rcu.cpp)
+target_link_libraries(bench_userspace_rcu PUBLIC bench_core urcu)
+target_include_directories(bench_userspace_rcu PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
